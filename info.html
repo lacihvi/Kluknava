@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaštieľ v Kľuknave</title>
+    <style>
+        html, body {
+            background: #141414 !important;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 10px;
+            color: #FFFFFF !important;
+            position: relative;
+        }
+        .lang-switcher {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            display: flex;
+            gap: 10px;
+            z-index: 100;
+        }
+        .lang-flag {
+            width: 30px;
+            height: 20px;
+            opacity: 0.4;
+            border-radius: 3px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+        /* ČISTÉ CSS PREPÍNANIE BEZ JAVASCRIPTU */
+        #lang-sk { display: block; }
+        #en { display: none; }
+        #flag-sk .lang-flag { opacity: 1; outline: 2px solid #E5A93C; }
+        
+        html:has(#en:target) #lang-sk { display: none; }
+        html:has(#en:target) #en { display: block; }
+        html:has(#en:target) #flag-sk .lang-flag { opacity: 0.4; outline: none; }
+        html:has(#en:target) #flag-en .lang-flag { opacity: 1; outline: 2px solid #E5A93C; }
+
+        .container {
+            max-width: 680px;
+            margin: 35px auto auto auto;
+            background: rgba(0, 0, 0, 0.4) !important;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+            text-align: justify;
+        }
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 30px;
+            color: #E5A93C !important;
+            text-align: center;
+            margin: 0 0 5px 0;
+        }
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 18px;
+            text-align: center;
+        }
+        p {
+            margin-bottom: 15px;
+            text-indent: 20px;
+        }
+        .highlight {
+            color: #E5A93C;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lang-switcher">
+        <a href="#" id="flag-sk" title="Slovensky">
+            <img src="img/64.png" alt="SK flag" class="lang-flag">
+        </a>
+        <a href="#en" id="flag-en" title="English">
+            <img src="img/65.png" alt="EN flag" class="lang-flag">
+        </a>
+    </div>
+
+    <div class="container">
+        
+        <!-- SLOVENSKÁ VERZIA -->
+        <div id="lang-sk">
+            <h1>Kaštieľ v Kľuknave</h1>
+            <h2>Čákiovský kaštieľ</h2>
+            
+            <p><span class="highlight">Čákiovský kaštieľ</span> stojí na miernom návrší nad riekou Hornád, neďaleko kostola sv. Kataríny Alexandrijskej. Patrí medzi významné historické pamiatky Spiša. Jeho najstaršie časti vznikli v druhej polovici 16. storočia ako renesančná kúria, ktorú vlastnili Thurzovci. Na stavbu sa použil kameň zo zrúcaniny neďalekého Richnavského hradu.</p>
+            
+            <p>Do vlastníctva rodu Čákiovcov sa kaštieľ dostal v roku 1693 a stal sa sídlom kľuknavsko-iliašovskej vetvy rodu. Gróf a neskorší kardinál <span class="highlight">Imrich Čáky</span> ho dal v rokoch 1715 – 1720 prestavať v barokovom slohu. Vznikla jednopodlažná štvorkrídlová budova s uzavretým nádvorím a štyrmi nárožnými vežami, ktorej podoba sa zachovala dodnes. Časť obytných priestorov neskôr dostala priestranné sály so štukovými zrkadlami na stropoch.</p>
+            
+            <p>Pamätná je aj zima roku 1831, keď kaštieľ obsadili poddaní z Kľuknavy, Richnavy a Krompách, rozhnevaní počas cholerovej epidémie. Čákiovci tu žili až do roku 1945. Po druhej svetovej vojne bol kaštieľ značne poškodený a obec ho využívala ako kancelárie starostu, ambulanciu, kaderníctvo, sobášnu sieň či knižnicu. Budova následne chátrala, až kým ju v roku 2007 nezrekonštruoval nový majiteľ. Dnes v nej sídli hotel s reštauráciou.</p>
+        </div>
+
+        <!-- ANGLICKÁ VERZIA -->
+        <div id="en">
+            <h1>Kľuknava Manor House</h1>
+            <h2>The Csáky Manor</h2>
+            
+            <p>The <span class="highlight">Csáky Manor House</span> stands on a gentle rise above the Hornád River, close to the Church of St. Catherine of Alexandria. It is one of the notable historical monuments of the Spiš region. Its oldest parts date back to the second half of the 16th century, when a Renaissance manor owned by the Thurzó family stood here. Stone from the ruins of the nearby Richnava Castle was used in its construction.</p>
+            
+            <p>The manor passed to the Csáky family in 1693 and became the seat of the Kľuknava-Iliašovce branch of the family. Count and later Cardinal <span class="highlight">Imre Csáky</span> had it rebuilt in the Baroque style between 1715 and 1720. The result was a single-storey, four-winged building with a closed courtyard and four corner towers, whose form has survived to this day. Some of the living quarters were later turned into spacious halls with stucco mirrors on the ceilings.</p>
+            
+            <p>The year 1831 is also remembered, when the manor was occupied by serfs from Kľuknava, Richnava and Krompachy, angered during a cholera epidemic. The Csáky family lived here until 1945. After the Second World War the heavily damaged manor was used by the municipality as the mayor's office, a doctor's surgery, a hairdresser, a wedding hall and a library. The building then fell into disrepair until a new owner reconstructed it in 2007. Today it houses a hotel with a restaurant.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
