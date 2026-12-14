@@ -3,6 +3,7 @@
 <include url="%VIEWER%/plugins/combobox.xml"/>
 <include url="skin/marker_upraveny.xml" />
 <include url="skin/vtourskin.xml" />
+<skin_settings maps="true" maps_type="google" maps_zoombuttons="false" maps_loadonfirstuse="true" />
 <include url="skin/vtourskin_design_ultra_light.xml" />
 <include url="%VIEWER%/plugins/showtext.xml" />
 
@@ -144,7 +145,7 @@
     ); -->
 </action>
 	
-	<scene name="Kastiel" title="Kaštieľ v Kľuknave" onstart="" thumburl="panos/KASTIEL.tiles/mobile_f.jpg" lat="" lng="" heading="">
+	<scene name="Kastiel" title="Kaštieľ v Kľuknave" onstart="" thumburl="panos/KASTIEL.tiles/mobile_f.jpg" lat="48.92047554052675" lng="20.938740687538328" heading="">
 
 		<view hlookat="-6" vlookat="-0.42" fovtype="MFOV" fov="73.653" maxpixelzoom="1.0" fovmin="70" fovmax="140" limitview="auto" />
 
