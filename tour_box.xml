@@ -1,6 +1,6 @@
 ﻿<krpano version="1.20.9" title="Virtual Tour">
 
-<include url="%VIEWER%/plugins/combobox.xml"/>
+<!--<include url="%VIEWER%/plugins/combobox.xml"/> -->
 <include url="skin/marker_upraveny.xml" />
 <include url="skin/vtourskin.xml" />
 <skin_settings maps="true" maps_type="google" maps_zoombuttons="false" maps_loadonfirstuse="true" />
