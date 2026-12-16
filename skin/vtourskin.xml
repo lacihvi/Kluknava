@@ -399,11 +399,11 @@
 
 
 	<!-- skin events -->
-	<!-- skin events -->
+	<!-- skin events delayedcall(3.0, skin_hideskin());  -->
 	<events name="skin_events" keep="true"
 	        onxmlcomplete="set(events[skin_events].onxmlcomplete, skin_showloading(true); ); skin_showloading(true); skin_startup();"
 	        onnewpano="skin_update_scene_infos(); skin_deeplinking_update_url();"
-	        onloadcomplete="skin_showloading(false); intro_start(); delayedcall(8.0, tween(layer[moj_text].alpha, 0.0, 5.0, default, set(layer[moj_text].visible,false))); delayedcall(3.0, skin_hideskin());"
+	        onloadcomplete="skin_showloading(false); intro_start(); delayedcall(8.0, tween(layer[moj_text].alpha, 0.0, 5.0, default, set(layer[moj_text].visible,false))); "
 	        onidle="skin_deeplinking_update_url();"
 	        onresize="skin_onresize();"
 	        onenterfullscreen.fullscreensupport="set(layer[skin_btn_fs].crop, '64|576|64|64');"
