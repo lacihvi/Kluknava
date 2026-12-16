@@ -1,9 +1,11 @@
 ﻿<krpano version="1.20.9" title="Virtual Tour">
 
-<!--<include url="%VIEWER%/plugins/combobox.xml"/> -->
+<!-- --> <include url="%VIEWER%/plugins/combobox.xml"/> 
 <include url="skin/marker_upraveny.xml" />
 <include url="skin/vtourskin.xml" />
+
 <skin_settings maps="true" maps_type="google" maps_zoombuttons="false" maps_loadonfirstuse="true" />
+
 <include url="skin/vtourskin_design_ultra_light.xml" />
 <include url="%VIEWER%/plugins/showtext.xml" />
 
@@ -38,7 +40,7 @@
 <!-- ZMENA: Úplne sme vymazali 'onchange'. Menu už pri zrode nespustí žiadnu chybu null -->
 <combobox name="cbscenes" 
           design="vtour" 
-          align="leftbottom" 
+          align="lefttop" 
           x="10" 
           y="10" 
           onloaded="add_scene_items();" 
@@ -144,6 +146,8 @@
         removelayer(introimage);
     ); -->
 </action>
+
+<maplink name="Štefanska Huta" title="Hámor v Štefanskej Hute" lat="48.91707590609894" lng="20.955687193189878" url="https://lacihvi.42web.io/Pano/Stefanska_huta/krpano.html" target="_blank" />	
 	
 	<scene name="Kastiel" title="Kaštieľ v Kľuknave" onstart="" thumburl="panos/KASTIEL.tiles/mobile_f.jpg" lat="48.92047554052675" lng="20.938740687538328" heading="">
 
