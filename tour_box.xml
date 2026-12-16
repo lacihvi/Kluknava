@@ -1,6 +1,6 @@
 ﻿<krpano version="1.20.9" title="Virtual Tour">
 
-<!-- --> <include url="%VIEWER%/plugins/combobox.xml"/> 
+<!--<include url="%VIEWER%/plugins/combobox.xml"/> -->
 <include url="skin/marker_upraveny.xml" />
 <include url="skin/vtourskin.xml" />
 
@@ -40,7 +40,7 @@
 <!-- ZMENA: Úplne sme vymazali 'onchange'. Menu už pri zrode nespustí žiadnu chybu null -->
 <combobox name="cbscenes" 
           design="vtour" 
-          align="lefttop" 
+          align="leftbottom" 
           x="10" 
           y="10" 
           onloaded="add_scene_items();" 
